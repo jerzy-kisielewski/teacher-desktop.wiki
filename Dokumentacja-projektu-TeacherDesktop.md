@@ -69,8 +69,9 @@ Kluczowe elementy:
 Klasa odpowiedzialna za zarządzanie danymi aplikacji, w tym za pobieranie adresu IP gospodarza oraz zarządzanie listą workspace'ów.
 
 Kluczowe elementy:
-   * DataStore: Wewnętrzna klasa przechowująca listę workspace'ów i adres IP hosta.
-   * saveWorkSpaces(): Metoda zapisująca workspace'y i ustawiająca adres IP hosta.
+   * DataStore: Wewnętrzna klasa statyczna przechowująca listę przestrzeni roboczych i adres IP hosta.
+   * saveWorkSpaces(): Metoda zapisująca przestrzenie robocze.
+   * setHostIp(): Metoda ustawiająca adres IP hosta na podstawie danych z arp.
 
 ### GroupsSidebar
 Klasa odpowiedzialna za panel boczny z listą grup. Umożliwia szybki dostęp do różnych grup użytkowników.
@@ -78,8 +79,18 @@ Klasa odpowiedzialna za panel boczny z listą grup. Umożliwia szybki dostęp do
 ### Message
 Klasa reprezentująca wiadomość w aplikacji. Zawiera informacje o workspace'ie, treści wiadomości oraz dacie utworzenia.
 
+Kluczowe elementy:
+   * Workspace workspace: Przestrzeń robocza, z której pochodzi wiadomość.
+   * String message: Treść wiadomości.
+   * String created: Data utworzenia wiadomości.
+
 ### Workspace
 Klasa reprezentująca workspace (środowisko pracy) użytkownika. Zawiera informacje o adresie IP oraz imieniu i nazwisku użytkownika.
+
+Kluczowe elementy:
+   * String ip: Adres IP przestrzeni roboczej.
+   * String firstName: Imię użytkownika przestrzeni roboczej.
+   * String lastName: Nazwisko użytkownika przestrzeni roboczej.
 
 # 4. Instalacja i uruchomienie
 1. Klonowanie repozytorium:
