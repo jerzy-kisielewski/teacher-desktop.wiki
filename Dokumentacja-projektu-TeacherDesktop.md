@@ -56,3 +56,14 @@ Klasa reprezentująca wiadomość w aplikacji. Zawiera informacje o workspace'ie
 
 ### Workspace
 Klasa reprezentująca workspace (środowisko pracy) użytkownika. Zawiera informacje o adresie IP oraz imieniu i nazwisku użytkownika.
+
+# 4. Instalacja i uruchomienie
+1. Klonowanie repozytorium:
+`git clone <URL_REPOZYTORIUM>`
+
+2. Budowanie projektu:
+   * Upewnij się, że masz zainstalowaną Javę oraz Maven/Gradle.
+   * W katalogu głównym projektu uruchom: `mvn clean install` lub `gradle build`
+
+3.Uruchamianie aplikacji:
+   * W katalogu głównym projektu uruchom: `mvn javafx:run` lub `gradle run`
