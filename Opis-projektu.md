@@ -1,1 +1,0 @@
-**TeacherDesktop** to aplikacja desktopowa napisana w języku Java z wykorzystaniem JavaFX, której celem jest ułatwienie pracy nauczycielom poprzez oferowanie narzędzi do zarządzania grupami, komunikacji oraz innych funkcji przydatnych w codziennej pracy.
