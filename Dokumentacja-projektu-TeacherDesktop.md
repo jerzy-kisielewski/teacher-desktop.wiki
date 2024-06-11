@@ -39,14 +39,38 @@ Aplikacja uruchamia główne okno (Stage) z trzema głównymi komponentami:
 ### MainApplication
 Główna klasa aplikacji odpowiedzialna za uruchomienie i inicjalizację okna głównego.
 
+Kluczowe elementy:
+   * start(Stage stage): Metoda ta jest punktem wejścia aplikacji JavaFX. Inicjalizuje główne elementy interfejsu:
+   * Topbar - górny pasek narzędzi
+   * GroupsSidebar - boczny pasek grup
+   * Chat - główny obszar czatu
+   * BorderPane layout: Używany do ustawienia rozmieszczenia komponentów w głównym oknie.
+   * Scene scene: Tworzy scenę o rozmiarze 800x600, która jest wyświetlana na głównej scenie (stage).
+
 ### Chat
 Klasa odpowiedzialna za wyświetlanie i zarządzanie wiadomościami w czacie. Wiadomości są ładowane z pliku JSON (messages.json), a następnie wyświetlane po odpowiedniej stronie okna, w zależności od tego, czy wiadomość pochodzi od gospodarza (host) czy od innych użytkowników.
+
+Kluczowe elementy:
+   * initHBox(): Inicjalizuje układ HBox z dwoma VBoxami (leftSide i rightSide) do wyświetlania wiadomości.
+   * initMessages(): Wczytuje wiadomości z pliku messages.json i dodaje je do odpowiednich VBoxów.
+   * showHostMessage(JSONObject message) oraz showMessage(JSONObject message): Metody do wyświetlania wiadomości w odpowiednim stylu, w zależności od tego, czy wiadomość pochodzi od hosta, czy od innych użytkowników.
 
 ### Topbar
 Klasa odpowiedzialna za górny pasek nawigacyjny, który zawiera menu oraz przyciski do szybkiego dostępu do różnych funkcji aplikacji.
 
+Kluczowe elementy:
+   * ImageView dla różnych ikon.
+   * MenuButton burger: Menu z opcjami takimi jak "Otwórz", "Zapisz", "Ustawienia", "Drukuj" i "Wyjdź".
+   * Button dla poszczególnych funkcji (grupy, czat, vcs).
+   * Label chatLabel: Etykieta z napisem "CZAT".
+   * Obsługa akcji dla poszczególnych przycisków i elementów menu.
+
 ### DataStoreManager
 Klasa odpowiedzialna za zarządzanie danymi aplikacji, w tym za pobieranie adresu IP gospodarza oraz zarządzanie listą workspace'ów.
+
+Kluczowe elementy:
+   * DataStore: Wewnętrzna klasa przechowująca listę workspace'ów i adres IP hosta.
+   * saveWorkSpaces(): Metoda zapisująca workspace'y i ustawiająca adres IP hosta.
 
 ### GroupsSidebar
 Klasa odpowiedzialna za panel boczny z listą grup. Umożliwia szybki dostęp do różnych grup użytkowników.
