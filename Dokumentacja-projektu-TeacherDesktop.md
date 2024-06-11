@@ -27,5 +27,5 @@ TeacherDesktop to aplikacja desktopowa napisana w języku Java z wykorzystaniem 
 * DataStoreManager.java
 * GroupsSidebar.java
 * Folder entities:
- * Message.java
- * Workspace.java
+   * Message.java
+   * Workspace.java
