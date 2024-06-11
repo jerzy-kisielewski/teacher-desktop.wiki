@@ -29,3 +29,9 @@ TeacherDesktop to aplikacja desktopowa napisana w języku Java z wykorzystaniem 
 * Folder entities:
    * Message.java
    * Workspace.java
+
+# 3. Opis działania
+Aplikacja uruchamia główne okno (Stage) z trzema głównymi komponentami:
+1. Górny pasek nawigacyjny (Topbar).
+2. Panel boczny z listą grup (GroupsSidebar).
+3. Główny panel czatu (Chat).
