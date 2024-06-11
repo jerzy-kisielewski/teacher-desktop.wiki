@@ -19,3 +19,13 @@
 
 # 1. Opis projektu
 TeacherDesktop to aplikacja desktopowa napisana w języku Java z wykorzystaniem JavaFX, której celem jest ułatwienie pracy nauczycielom poprzez oferowanie narzędzi do zarządzania grupami, komunikacji oraz innych funkcji przydatnych w codziennej pracy.
+
+# 2. Struktura projektu
+* MainApplication.java
+* Chat.java
+* Topbar.java
+* DataStoreManager.java
+* GroupsSidebar.java
+* Folder entities:
+ * Message.java
+ * Workspace.java
