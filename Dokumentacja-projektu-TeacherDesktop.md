@@ -6,7 +6,7 @@
 3. Opis działania
 
 4. Opis klas
-   * MainApplication.java
+   * MainApplication
    * Chat
    * Topbar
    * DataStoreManager
