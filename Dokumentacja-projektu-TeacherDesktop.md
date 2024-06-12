@@ -93,12 +93,14 @@ Kluczowe elementy:
    * String lastName: Nazwisko użytkownika przestrzeni roboczej.
 
 # 4. Instalacja i uruchomienie
-1. Klonowanie repozytorium:
+1. Do prawidłowego działania aplikacji potrzebny będzie pakiet net-tools. Instalacja na linuksie z rodziny Debian:
+`sudo apt install net-tools`.
+2. Klonowanie repozytorium:
 `git clone <URL_REPOZYTORIUM>`
 
-2. Budowanie projektu:
+3. Budowanie projektu:
    * Upewnij się, że masz zainstalowaną Javę oraz Maven/Gradle.
    * W katalogu głównym projektu uruchom: `mvn clean install` lub `gradle build`
 
-3.Uruchamianie aplikacji:
+4.Uruchamianie aplikacji:
    * W katalogu głównym projektu uruchom: `mvn javafx:run` lub `gradle run`
