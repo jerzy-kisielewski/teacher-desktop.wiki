@@ -93,7 +93,7 @@ Kluczowe elementy:
    * String lastName: Nazwisko użytkownika przestrzeni roboczej.
 
 # 4. Instalacja i uruchomienie
-1. Do prawidłowego działania aplikacji potrzebny będzie pakiet net-tools. Instalacja na linuksie z rodziny Debian:
+1. Do prawidłowego działania aplikacji potrzebny będzie pakiet net-tools. Instalacja na linuksie z rodziny Debian:    
 `sudo apt install net-tools`.
 2. Klonowanie repozytorium:
 `git clone <URL_REPOZYTORIUM>`
