@@ -96,7 +96,7 @@ Kluczowe elementy:
 1. Do prawidłowego działania aplikacji potrzebny będzie pakiet net-tools. Instalacja na linuksie z rodziny Debian:    
 `sudo apt install net-tools`.
 2. Klonowanie repozytorium:
-`git clone <URL_REPOZYTORIUM>`
+`git clone https://github.com/jerzy-kisielewski/teacher-desktop.git`
 
 3. Budowanie projektu:
    * Upewnij się, że masz zainstalowaną Javę oraz Maven/Gradle.
